@@ -33,7 +33,6 @@
 - **Master Expert Sécurité du SI (RNCP 7)** - La Plateforme *(2027-2029, en alternance)*
 - **Licence Administrateur d'Infrastructures Sécurisées (RNCP 6)** - La Plateforme *(2024-2027)*
   - Pédagogie « learning by doing » : projets en équipes de 3, méthode agile, soutenances
-  - Moyenne générale : **19,72/20** (1ère année) · **19,31/20** (2ème année)
 - **Diplôme de technicien son et lumière** - IMFP *(2021)*
 - **BTS Audiovisuel** - ESEC *(2015-2017)*
 - **Bac S, mention Bien** - Lycée Claude-Fauriel *(2013)*
