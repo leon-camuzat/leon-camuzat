@@ -1,10 +1,17 @@
 ## Léon Camuzat
 ### Administrateur d'infrastructures réseaux sécurisées, accès distants (bastion, VPN, contrôle d'accès)
 
-Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administrateur d'Infrastructures Sécurisées (RNCP 6) à [La Plateforme](https://laplateforme.io).
+Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administrateur d'Infrastructures Sécurisées (RNCP 6) à [La Plateforme](https://laplateforme.io). Passionné de Linux et d'automatisation.
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
+![draw.io](https://img.shields.io/badge/draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+![Apache Guacamole](https://img.shields.io/badge/Apache_Guacamole-578B34?style=for-the-badge&logo=apache&logoColor=white)
+![Bitwarden](https://img.shields.io/badge/Bitwarden-175DDC?style=for-the-badge&logo=bitwarden&logoColor=white)
 
 [CV](https://github.com/leon-camuzat/CV) | [Portfolio](https://leon-camuzat.github.io/mon_portfolio) | [LinkedIn](https://www.linkedin.com/in/leon-camuzat) | [Email](mailto:leon.camuzat@laplateforme.io)
-
 ---
 
 ### 💼 Expérience
