@@ -48,7 +48,15 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 
 [Bastion Guacamole](https://github.com/leon-camuzat/Bastion) | [VPN](https://github.com/leon-camuzat/VPN) | [LDAP](https://github.com/leon-camuzat/LDAP) | [Azure AD](https://github.com/leon-camuzat/Azure_AD)
 
-**3. Systèmes, réseau & automatisation**
+**3. Conformité & audit**
+
+![Nessus](https://img.shields.io/badge/Nessus-00C176?style=flat&logo=tenable&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white)
+![RGPD](https://img.shields.io/badge/RGPD-003189?style=flat&logoColor=white)
+
+[Nessus & Metasploit](https://github.com/leon-camuzat/Nessus) | [Projet RGPD](https://github.com/leon-camuzat/Projet---RGPD)
+
+**4. Systèmes, réseau & automatisation**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
@@ -60,14 +68,6 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 [Mini Lab](https://github.com/leon-camuzat/Mini_Lab) | [Active Directory](https://github.com/leon-camuzat/WIndows_Server_AD) | [Holodeck](https://github.com/leon-camuzat/Holodeck) | [Ansible](https://github.com/leon-camuzat/Ansible) | [Docker Swarm](https://github.com/leon-camuzat/Docker_Swarm)
-
-**4. Conformité & audit**
-
-![Nessus](https://img.shields.io/badge/Nessus-00C176?style=flat&logo=tenable&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white)
-![RGPD](https://img.shields.io/badge/RGPD-003189?style=flat&logoColor=white)
-
-[Nessus & Metasploit](https://github.com/leon-camuzat/Nessus) | [Projet RGPD](https://github.com/leon-camuzat/Projet---RGPD)
 
 ---
 
