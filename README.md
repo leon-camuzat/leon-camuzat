@@ -33,7 +33,6 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-3D8FD1?style=flat&logoColor=white)
 ![ELK](https://img.shields.io/badge/ELK-005571?style=flat&logo=elastic&logoColor=white)
-![TheHive](https://img.shields.io/badge/TheHive-F3D02F?style=flat&logoColor=black)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
 
 [Plateforme SOC](https://github.com/leon-camuzat/Plateforme_SOC) | [Wazuh EDR](https://github.com/leon-camuzat/Wazuh_EDR) | [Analyse Forensic](https://github.com/leon-camuzat/Analyse_Forensic)
@@ -43,10 +42,8 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 ![Apache Guacamole](https://img.shields.io/badge/Apache_Guacamole-578B34?style=flat&logo=apache&logoColor=white)
 ![OpenVPN](https://img.shields.io/badge/OpenVPN-EA7E20?style=flat&logo=openvpn&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat&logo=windows&logoColor=white)
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat&logo=microsoft&logoColor=white)
-![OpenLDAP](https://img.shields.io/badge/OpenLDAP-000000?style=flat&logo=openldap&logoColor=white)
 
-[Bastion Guacamole](https://github.com/leon-camuzat/Bastion) | [VPN](https://github.com/leon-camuzat/VPN) | [LDAP](https://github.com/leon-camuzat/LDAP) | [Azure AD](https://github.com/leon-camuzat/Azure_AD)
+[Bastion Guacamole](https://github.com/leon-camuzat/Bastion) | [VPN](https://github.com/leon-camuzat/VPN)
 
 **3. Conformité & audit**
 
@@ -56,18 +53,14 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 
 [Nessus & Metasploit](https://github.com/leon-camuzat/Nessus) | [Projet RGPD](https://github.com/leon-camuzat/Projet---RGPD)
 
-**4. Systèmes, réseau & automatisation**
+**4. Systèmes & réseau**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat&logo=windows&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-[Mini Lab](https://github.com/leon-camuzat/Mini_Lab) | [Active Directory](https://github.com/leon-camuzat/WIndows_Server_AD) | [Holodeck](https://github.com/leon-camuzat/Holodeck) | [Ansible](https://github.com/leon-camuzat/Ansible) | [Docker Swarm](https://github.com/leon-camuzat/Docker_Swarm)
+[Active Directory](https://github.com/leon-camuzat/WIndows_Server_AD) | [Docker Swarm](https://github.com/leon-camuzat/Docker_Swarm)
 
 ---
 
