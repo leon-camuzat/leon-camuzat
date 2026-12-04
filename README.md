@@ -27,6 +27,13 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 
 ---
 
+### 🎓 Formation & certifications
+
+- Master Expert Sécurité du SI (RNCP 7), La Plateforme (2027-2029, alternance)
+- Licence Administrateur d'Infrastructures Sécurisées (RNCP 6), La Plateforme (2024-2027, alternance)
+- Parcours antérieur : technicien son et lumière (IMFP, 2021), BTS Audiovisuel (ESEC, 2017), Bac S mention Bien
+- LPIC-1 (en préparation), MOOC CNIL Atelier RGPD, anglais B2, espagnol B1
+
 ### 🛠️ Compétences & projets
 
 **1. Supervision & réponse à incident**
@@ -61,15 +68,6 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 [Active Directory](https://github.com/leon-camuzat/WIndows_Server_AD) | [Docker Swarm](https://github.com/leon-camuzat/Docker_Swarm)
-
----
-
-### 🎓 Formation & certifications
-
-- Master Expert Sécurité du SI (RNCP 7), La Plateforme (2027-2029, alternance)
-- Licence Administrateur d'Infrastructures Sécurisées (RNCP 6), La Plateforme (2024-2027, alternance)
-- Parcours antérieur : technicien son et lumière (IMFP, 2021), BTS Audiovisuel (ESEC, 2017), Bac S mention Bien
-- LPIC-1 (en préparation), MOOC CNIL Atelier RGPD, anglais B2, espagnol B1
 
 ---
 
