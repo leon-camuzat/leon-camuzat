@@ -8,7 +8,7 @@ Alternant à la **DSI de la Ville de Marseille** (équipe Cyber) · Licence Admi
 ### 💼 Expérience
 **Alternant Sécurité du SI** – DSI Ville de Marseille, équipe Cyber *(sept. 2025 – août 2027)*
 - **SOC & EDR** : qualification et investigation des alertes, administration de la console EDR, intervention sur les postes compromis, rapport quotidien à l'équipe sécurité
-- **Bastion d'accès de secours** : conception d'une solution open source (Apache Guacamole) pour les serveurs de la DSI et les prestataires, à l'échelle d'un SI de ~10 000 agents, présentée au RSSI
+- **Bastion d'accès de secours** : conception d'une solution open source (Apache Guacamole) pour les serveurs de la DSI, présentée au RSSI
 - **Sécurité opérationnelle** : poste de contrôle des supports USB, certificats de signature électronique, mallette de tests d'intrusion physique, support N1 (ITSM)
 
 ---
