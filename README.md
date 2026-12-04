@@ -3,6 +3,8 @@
 
 Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administrateur d'Infrastructures Sécurisées (RNCP 6) à [La Plateforme](https://laplateforme.io). Passionné de Linux et d'automatisation.
 
+**Environnement de travail**
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -12,6 +14,7 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 ![Bitwarden](https://img.shields.io/badge/Bitwarden-175DDC?style=for-the-badge&logo=bitwarden&logoColor=white)
 
 [CV](https://github.com/leon-camuzat/CV) | [Portfolio](https://leon-camuzat.github.io/mon_portfolio) | [LinkedIn](https://www.linkedin.com/in/leon-camuzat) | [Email](mailto:leon.camuzat@laplateforme.io)
+
 ---
 
 ### 💼 Expérience
@@ -77,7 +80,15 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 
 ---
 
+### 🎧 Veille
+
+[Underscore_](https://www.youtube.com/@_Underscore_) | [NoLimitSecu](https://www.nolimitsecu.fr/) | [IT-Connect](https://www.it-connect.fr/)
+
+---
+
 ### 📂 Tous les projets
+
+Chaque projet est accompagné de sa documentation technique en PDF, disponible dans son dépôt.
 
 <details>
 <summary>3ème année (détection, vulnérabilités, conformité)</summary>
@@ -86,13 +97,13 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 
 **Détection & Réponse à incident**
 
-- [Plateforme SOC](https://github.com/leon-camuzat/Plateforme_SOC) : monitoring temps réel (Zabbix, Prometheus, Grafana), analyse (Wireshark, ELK), traitement des incidents (TheHive, MISP), alerting automatisé et audit de l'infrastructure (Lynis, Docker Bench, Trivy).
-- [Wazuh EDR](https://github.com/leon-camuzat/Wazuh_EDR) : Wazuh 4.14 en lab isolé, FIM, surveillance des processus et ports, règles personnalisées mappées MITRE (T1136), simulation d'attaque (nmap, hydra), réponse active iptables, intégration Elastic Stack (KQL).
-- [Analyse Forensic](https://github.com/leon-camuzat/Analyse_Forensic) : méthodologie complète (collecte, hash SHA-256, analyse, reporting), identification de la victime (NBNS, Kerberos), détection d'un RAT Java et de son C2, IOC mappés MITRE ATT&CK.
+- [Plateforme SOC](https://github.com/leon-camuzat/Plateforme_SOC) : monitoring temps réel (Zabbix, Prometheus, Grafana), analyse (Wireshark, ELK), traitement des incidents (TheHive, MISP), alerting automatisé et audit de l'infrastructure (Lynis, Docker Bench, Trivy). [📄 Doc](https://github.com/leon-camuzat/Plateforme_SOC/blob/main/%F0%9F%93%9ADocumentation_Plateforme_SOC.pdf)
+- [Wazuh EDR](https://github.com/leon-camuzat/Wazuh_EDR) : Wazuh 4.14 en lab isolé, FIM, surveillance des processus et ports, règles personnalisées mappées MITRE (T1136), simulation d'attaque (nmap, hydra), réponse active iptables, intégration Elastic Stack (KQL). [📄 Doc](https://github.com/leon-camuzat/Wazuh_EDR/blob/main/%F0%9F%93%9ADocumentation_Wazuh_EDR_Plateforme_B3_Cyber_CAMUZAT_L%C3%A9on_VF_2.pdf)
+- [Analyse Forensic](https://github.com/leon-camuzat/Analyse_Forensic) : méthodologie complète (collecte, hash SHA-256, analyse, reporting), identification de la victime (NBNS, Kerberos), détection d'un RAT Java et de son C2, IOC mappés MITRE ATT&CK. [📄 Doc](https://github.com/leon-camuzat/Analyse_Forensic/blob/main/Documentation_Projet_Analyse%20Forensic_B3_La_Plateforme_CL.pdf)
 
 **Gestion des vulnérabilités**
 
-- [Nessus](https://github.com/leon-camuzat/Nessus) : scan CVSS (Metasploitable 2), exploitation Metasploit (Samba « usermap_script » jusqu'à root, Meterpreter), remédiation et durcissement SSH.
+- [Nessus](https://github.com/leon-camuzat/Nessus) : scan CVSS (Metasploitable 2), exploitation Metasploit (Samba « usermap_script » jusqu'à root, Meterpreter), remédiation et durcissement SSH. [📄 Doc](https://github.com/leon-camuzat/Nessus/blob/main/%F0%9F%93%9ADocumentation_Plateforme_Nessus_B3_Cyber_CAMUZAT_LEON.pdf)
 
 **Conformité**
 
@@ -133,7 +144,7 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 
 **Sécurité**
 
-- [Bastion Guacamole](https://github.com/leon-camuzat/Bastion) : RDP/SSH/VNC via navigateur, reverse proxy HTTPS, double interface. Point de départ du POC de bastion réalisé à la DSI.
+- [Bastion Guacamole](https://github.com/leon-camuzat/Bastion) : RDP/SSH/VNC via navigateur, reverse proxy HTTPS, double interface. Point de départ du POC de bastion réalisé à la DSI. [📄 Doc](https://github.com/leon-camuzat/Bastion/blob/main/DOC_Bastion.pdf)
 - [Mini Lab](https://github.com/leon-camuzat/Mini_Lab) : NFS RAID5, DHCP/DNS/LDAP en failover, PAM-LDAP.
 - [VPN](https://github.com/leon-camuzat/VPN) : OpenVPN, certificats easy-rsa.
 - [Wireshark](https://github.com/leon-camuzat/Wire_Shark) : analyse de trames et de protocoles selon le modèle OSI.
@@ -162,17 +173,5 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 **Développement Web & Python**
 
 - [Portfolio](https://github.com/leon-camuzat/mon_portfolio), [Fan-site](https://github.com/leon-camuzat/fan_site), [Morpion](https://github.com/leon-camuzat/Morpion)
-
-</details>
-
-<details>
-<summary>Projets personnels (<a href="https://github.com/leon-camuzat/Station_de_Travail">Station de travail</a>)</summary>
-
-<br>
-
-- Lab Bastion : pare-feu, bastion, XRDP, AD, NAS, Web interne
-- Vaultwarden auto-hébergé, clé USB chiffrée et sauvegardes automatisées
-- IA & n8n : API Claude, pont local, anonymisation des données avant envoi (RGPD)
-- Dashboard Electron centralisant projets, compétences et certifications
 
 </details>
