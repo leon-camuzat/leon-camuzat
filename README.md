@@ -90,13 +90,13 @@ Chaque projet est accompagné de sa documentation technique en PDF, disponible d
 
 **Supervision & réponse à incident**
 
-- [Plateforme SOC](https://github.com/leon-camuzat/Plateforme_SOC) : monitoring temps réel (Zabbix, Prometheus, Grafana), analyse (Wireshark, ELK), traitement des incidents (TheHive, MISP), alerting automatisé et audit de l'infrastructure (Lynis, Docker Bench, Trivy). [📄 Doc](https://github.com/leon-camuzat/Plateforme_SOC/blob/main/%F0%9F%93%9ADocumentation_Plateforme_SOC.pdf)
-- [Wazuh EDR](https://github.com/leon-camuzat/Wazuh_EDR) : Wazuh 4.14 en lab isolé, FIM, surveillance des processus et ports, règles personnalisées mappées MITRE (T1136), simulation d'attaque (nmap, hydra), réponse active iptables, intégration Elastic Stack (KQL). [📄 Doc](https://github.com/leon-camuzat/Wazuh_EDR/blob/main/%F0%9F%93%9ADocumentation_Wazuh_EDR_Plateforme_B3_Cyber_CAMUZAT_L%C3%A9on_VF_2.pdf)
-- [Analyse Forensic](https://github.com/leon-camuzat/Analyse_Forensic) : méthodologie complète (collecte, hash SHA-256, analyse, reporting), identification de la victime (NBNS, Kerberos), détection d'un RAT Java et de son C2, IOC mappés MITRE ATT&CK. [📄 Doc](https://github.com/leon-camuzat/Analyse_Forensic/blob/main/Documentation_Projet_Analyse%20Forensic_B3_La_Plateforme_CL.pdf)
+- [Plateforme SOC](https://github.com/leon-camuzat/Plateforme_SOC) : monitoring temps réel (Zabbix, Prometheus, Grafana), analyse (Wireshark, ELK), traitement des incidents (TheHive, MISP), alerting automatisé et audit de l'infrastructure (Lynis, Docker Bench, Trivy).
+- [Wazuh EDR](https://github.com/leon-camuzat/Wazuh_EDR) : Wazuh 4.14 en lab isolé, FIM, surveillance des processus et ports, règles personnalisées mappées MITRE (T1136), simulation d'attaque (nmap, hydra), réponse active iptables, intégration Elastic Stack (KQL).
+- [Analyse Forensic](https://github.com/leon-camuzat/Analyse_Forensic) : méthodologie complète (collecte, hash SHA-256, analyse, reporting), identification de la victime (NBNS, Kerberos), détection d'un RAT Java et de son C2, IOC mappés MITRE ATT&CK.
 
 **Conformité & audit**
 
-- [Nessus](https://github.com/leon-camuzat/Nessus) : scan CVSS (Metasploitable 2), exploitation Metasploit (Samba « usermap_script » jusqu'à root, Meterpreter), remédiation et durcissement SSH. [📄 Doc](https://github.com/leon-camuzat/Nessus/blob/main/%F0%9F%93%9ADocumentation_Plateforme_Nessus_B3_Cyber_CAMUZAT_LEON.pdf)
+- [Nessus](https://github.com/leon-camuzat/Nessus) : scan CVSS (Metasploitable 2), exploitation Metasploit (Samba « usermap_script » jusqu'à root, Meterpreter), remédiation et durcissement SSH.
 - [Projet RGPD](https://github.com/leon-camuzat/Projet---RGPD) : registre des traitements, AIPD/DPIA, simulation de violation de données, audit de conformité.
 
 </details>
@@ -141,7 +141,7 @@ Chaque projet est accompagné de sa documentation technique en PDF, disponible d
 
 **Accès sécurisés**
 
-- [Bastion Guacamole](https://github.com/leon-camuzat/Bastion) : RDP/SSH/VNC via navigateur, reverse proxy HTTPS, double interface. Point de départ du POC de bastion réalisé à la DSI. [📄 Doc](https://github.com/leon-camuzat/Bastion/blob/main/DOC_Bastion.pdf)
+- [Bastion Guacamole](https://github.com/leon-camuzat/Bastion) : RDP/SSH/VNC via navigateur, reverse proxy HTTPS, double interface. Point de départ du POC de bastion réalisé à la DSI.
 - [VPN](https://github.com/leon-camuzat/VPN) : OpenVPN, certificats easy-rsa.
 - [LDAP](https://github.com/leon-camuzat/LDAP) : OpenLDAP, politique de mots de passe (ppolicy).
 
