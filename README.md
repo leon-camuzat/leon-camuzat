@@ -76,7 +76,7 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 Chaque projet est accompagné de sa documentation technique en PDF, disponible dans son dépôt.
 
 <details>
-<summary>3ème année (supervision, vulnérabilités, conformité)</summary>
+<summary>3ème année</summary>
 
 <br>
 
@@ -94,7 +94,7 @@ Chaque projet est accompagné de sa documentation technique en PDF, disponible d
 </details>
 
 <details>
-<summary>2ème année (supervision, accès, systèmes, automatisation)</summary>
+<summary>2ème année</summary>
 
 <br>
 
@@ -123,7 +123,7 @@ Chaque projet est accompagné de sa documentation technique en PDF, disponible d
 </details>
 
 <details>
-<summary>1ère année (analyse réseau, accès, systèmes, réseau)</summary>
+<summary>1ère année</summary>
 
 <br>
 
