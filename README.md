@@ -1,7 +1,7 @@
 ## Léon Camuzat
 ### Administrateur d'infrastructures réseaux sécurisées, accès distants (bastion, VPN, contrôle d'accès)
 
-Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administrateur d'Infrastructures Sécurisées (RNCP 6) à [La Plateforme](https://laplateforme.io). Passionné de Linux et d'automatisation.
+Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administrateur d'Infrastructures Sécurisées (RNCP 6) à [La Plateforme](https://laplateforme.io).
 
 [CV](https://github.com/leon-camuzat/CV) | [Portfolio](https://leon-camuzat.github.io/mon_portfolio) | [LinkedIn](https://www.linkedin.com/in/leon-camuzat) | [Email](mailto:leon.camuzat@laplateforme.io)
 
