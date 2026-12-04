@@ -32,7 +32,8 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 - Master Expert Sécurité du SI (RNCP 7), La Plateforme (2027-2029, alternance)
 - Licence Administrateur d'Infrastructures Sécurisées (RNCP 6), La Plateforme (2024-2027, alternance)
 - Parcours antérieur : technicien son et lumière (IMFP, 2021), BTS Audiovisuel (ESEC, 2017), Bac S mention Bien
-- MOOC CNIL Atelier RGPD, anglais B2, espagnol B1
+- MOOC CNIL Atelier RGPD
+- Anglais B2 (TOEIC Listening & Reading : 790)
 
 ---
 
