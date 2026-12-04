@@ -1,7 +1,7 @@
 ## Léon Camuzat
 ### Administrateur d'infrastructures réseaux sécurisées, accès distants (bastion, VPN, contrôle d'accès)
 
-Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administrateur d'Infrastructures Sécurisées (RNCP 6) à [La Plateforme](https://laplateforme.io).
+Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administrateur d'Infrastructures Sécurisées (RNCP 6) à [La Plateforme](https://laplateforme.io). Passionné de Linux et d'automatisation.
 
 **Environnement de travail**
 
@@ -36,7 +36,13 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 
 ---
 
-### 🛠️ Compétences & projets
+### 🎧 Veille
+
+[Underscore_](https://www.youtube.com/@_Underscore_) | [NoLimitSecu](https://www.nolimitsecu.fr/) | [IT-Connect](https://www.it-connect.fr/)
+
+---
+
+### 🛠️ Compétences
 
 **1. Supervision & réponse à incident**
 
@@ -44,15 +50,11 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 ![ELK](https://img.shields.io/badge/ELK-005571?style=flat&logo=elastic&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
 
-[Plateforme SOC](https://github.com/leon-camuzat/Plateforme_SOC) | [Wazuh EDR](https://github.com/leon-camuzat/Wazuh_EDR) | [Analyse Forensic](https://github.com/leon-camuzat/Analyse_Forensic)
-
 **2. Accès sécurisés**
 
 ![Apache Guacamole](https://img.shields.io/badge/Apache_Guacamole-578B34?style=flat&logo=apache&logoColor=white)
 ![OpenVPN](https://img.shields.io/badge/OpenVPN-EA7E20?style=flat&logo=openvpn&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat&logo=windows&logoColor=white)
-
-[Bastion Guacamole](https://github.com/leon-camuzat/Bastion) | [VPN](https://github.com/leon-camuzat/VPN)
 
 **3. Conformité & audit**
 
@@ -60,22 +62,12 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white)
 ![RGPD](https://img.shields.io/badge/RGPD-003189?style=flat&logoColor=white)
 
-[Nessus & Metasploit](https://github.com/leon-camuzat/Nessus) | [Projet RGPD](https://github.com/leon-camuzat/Projet---RGPD)
-
 **4. Systèmes & réseau**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat&logo=windows&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-[Active Directory](https://github.com/leon-camuzat/WIndows_Server_AD) | [Docker Swarm](https://github.com/leon-camuzat/Docker_Swarm)
-
----
-
-### 🎧 Veille
-
-[Underscore_](https://www.youtube.com/@_Underscore_) | [NoLimitSecu](https://www.nolimitsecu.fr/) | [IT-Connect](https://www.it-connect.fr/)
 
 ---
 
