@@ -34,6 +34,8 @@ Alternant à la DSI de la Ville de Marseille (équipe Cyber), Licence Administra
 - Parcours antérieur : technicien son et lumière (IMFP, 2021), BTS Audiovisuel (ESEC, 2017), Bac S mention Bien
 - LPIC-1 (en préparation), MOOC CNIL Atelier RGPD, anglais B2, espagnol B1
 
+---
+
 ### 🛠️ Compétences & projets
 
 **1. Supervision & réponse à incident**
